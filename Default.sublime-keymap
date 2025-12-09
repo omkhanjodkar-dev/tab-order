@@ -1,0 +1,10 @@
+[
+    {
+        "keys": ["ctrl+tab"], 
+        "command": "next_tab_in_order"
+    },
+    {
+        "keys": ["ctrl+shift+tab"], 
+        "command": "prev_tab_in_order"
+    }
+]
